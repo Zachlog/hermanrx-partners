@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="color-scheme" content="light dark">
+  <meta name="supported-color-schemes" content="light dark">
+  <title>Something new — let's talk</title>
+  <!--[if mso]>
+  <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+  </xml>
+  <style>
+    table {border-collapse:collapse;}
+    .fallback-font {font-family: Arial, sans-serif !important;}
+  </style>
+  <![endif]-->
+  <style>
+    /* === RESET === */
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+    body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; background-color: #0a0a0c; }
+
+    /* === BASE STYLES === */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+    .email-body {
+      background-color: #0a0a0c;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #e0ddd5;
+    }
+
+    .email-container {
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    /* === HEADER === */
+    .header-cell {
+      padding: 40px 32px 32px;
+      text-align: center;
+    }
+
+    .logo-img {
+      width: 160px;
+      height: auto;
+    }
+
+    /* === HERO === */
+    .hero-cell {
+      padding: 10px 32px 36px;
+    }
+
+    .greeting {
+      font-size: 15px;
+      color: #a09d95;
+      margin: 0 0 20px;
+      line-height: 1.6;
+      font-weight: 400;
+    }
+
+    .hero-headline {
+      font-size: 28px;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0 0 18px;
+      line-height: 1.3;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-headline em {
+      font-style: normal;
+      color: #d4c57c;
+    }
+
+    .body-text {
+      font-size: 15px;
+      color: #b8b5ad;
+      line-height: 1.7;
+      margin: 0 0 16px;
+      font-weight: 400;
+    }
+
+    .body-text strong {
+      color: #e0ddd5;
+      font-weight: 600;
+    }
+
+    .body-text a {
+      color: #d4c57c;
+      text-decoration: underline;
+    }
+
+    /* === DIVIDER === */
+    .divider {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      margin: 0;
+    }
+
+    /* === SECTION LABEL === */
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #d4c57c;
+      margin: 0 0 10px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0 0 8px;
+      line-height: 1.3;
+    }
+
+    .section-subtitle {
+      font-size: 14px;
+      color: #8a877f;
+      margin: 0 0 24px;
+      line-height: 1.5;
+    }
+
+    /* === CPA TABLE === */
+    .cpa-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .cpa-table th {
+      background-color: rgba(212,197,124,0.08);
+      padding: 12px 16px;
+      text-align: left;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #d4c57c;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .cpa-table th:last-child {
+      text-align: right;
+    }
+
+    .cpa-table td {
+      padding: 14px 16px;
+      font-size: 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+
+    .cpa-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .cpa-table .therapy-name-cell {
+      color: #e0ddd5;
+      font-weight: 500;
+    }
+
+    .cpa-table .cpa-amount {
+      text-align: right;
+      font-weight: 700;
+      color: #4ecdc4;
+      font-size: 16px;
+    }
+
+    .cpa-table .cpa-amount.highlight {
+      color: #d4c57c;
+      font-size: 18px;
+    }
+
+    .cpa-table .category-row td {
+      background-color: rgba(255,255,255,0.02);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #8a877f;
+      padding: 10px 16px;
+    }
+
+    /* === DEAL CARD === */
+    .deal-card {
+      background: linear-gradient(135deg, rgba(212,197,124,0.08) 0%, rgba(78,205,196,0.06) 100%);
+      border: 1px solid rgba(212,197,124,0.15);
+      border-radius: 14px;
+      padding: 28px 24px;
+      margin: 0 0 10px;
+    }
+
+    .deal-card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0 0 14px;
+    }
+
+    .deal-item {
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+
+    .deal-item:last-child {
+      border-bottom: none;
+    }
+
+    .deal-icon {
+      color: #d4c57c;
+      font-size: 16px;
+      margin-right: 8px;
+    }
+
+    .deal-text {
+      font-size: 14px;
+      color: #b8b5ad;
+      line-height: 1.6;
+    }
+
+    .deal-text strong {
+      color: #e0ddd5;
+    }
+
+    /* === STAT PILLS === */
+    .stat-row {
+      text-align: center;
+      padding: 6px 0;
+    }
+
+    .stat-pill {
+      display: inline-block;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 40px;
+      padding: 10px 20px;
+      margin: 5px 4px;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 22px;
+      font-weight: 700;
+      color: #d4c57c;
+      display: block;
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: #8a877f;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: block;
+      margin-top: 2px;
+    }
+
+    /* === CTA BUTTON === */
+    .cta-cell {
+      text-align: center;
+      padding: 32px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #d4c57c 0%, #bfa94e 100%);
+      color: #0a0a0c !important;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 16px 40px;
+      border-radius: 50px;
+      letter-spacing: 0.3px;
+    }
+
+    .cta-btn:hover {
+      background: linear-gradient(135deg, #e0d28a 0%, #c9b458 100%);
+    }
+
+    .cta-secondary {
+      display: inline-block;
+      font-size: 13px;
+      color: #8a877f;
+      margin-top: 12px;
+    }
+
+    .cta-secondary a {
+      color: #d4c57c;
+      text-decoration: underline;
+    }
+
+    /* === COMPARE SECTION === */
+    .compare-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 8px;
+    }
+
+    .compare-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #e0ddd5;
+      margin: 0 0 4px;
+    }
+
+    .compare-detail {
+      font-size: 12px;
+      color: #8a877f;
+      margin: 0;
+    }
+
+    .compare-badge {
+      display: inline-block;
+      background: rgba(78,205,196,0.12);
+      color: #4ecdc4;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-left: 8px;
+    }
+
+    /* === SIGNATURE === */
+    .signature {
+      padding: 32px;
+      font-size: 14px;
+      color: #b8b5ad;
+      line-height: 1.7;
+    }
+
+    .signature strong {
+      color: #e0ddd5;
+    }
+
+    /* === FOOTER === */
+    .footer-cell {
+      padding: 24px 32px 40px;
+      text-align: center;
+      font-size: 12px;
+      color: #5a5750;
+      line-height: 1.6;
+    }
+
+    .footer-cell a {
+      color: #8a877f;
+      text-decoration: underline;
+    }
+
+    /* === MOBILE === */
+    @media screen and (max-width: 600px) {
+      .email-container {
+        width: 100% !important;
+      }
+      .hero-cell, .signature, .cta-cell, .footer-cell {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+      }
+      .hero-headline {
+        font-size: 24px !important;
+      }
+      .section-title {
+        font-size: 20px !important;
+      }
+      .stat-pill {
+        padding: 8px 14px !important;
+      }
+      .stat-number {
+        font-size: 18px !important;
+      }
+    }
+  </style>
+</head>
+<body class="email-body" style="margin:0;padding:0;background-color:#0a0a0c;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="email-body" style="background-color:#0a0a0c;">
+    <tr>
+      <td align="center" style="padding:0;">
+        <!--[if mso]><table role="presentation" width="620" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
+        <table role="presentation" class="email-container" width="100%" style="max-width:620px;" cellpadding="0" cellspacing="0" border="0">
+
+          <!-- ===== HEADER ===== -->
+          <tr>
+            <td class="header-cell" style="padding:40px 32px 32px;text-align:center;">
+              <p style="margin:0;font-size:28px;font-weight:800;letter-spacing:1px;color:#d4c57c;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">HERMAN<span style="color:#ffffff;">RX</span></p>
+            </td>
+          </tr>
+
+          <!-- ===== PERSONAL GREETING ===== -->
+          <tr>
+            <td class="hero-cell" style="padding:10px 32px 36px;">
+
+              <p class="greeting" style="font-size:15px;color:#a09d95;margin:0 0 20px;line-height:1.6;">Hey [First Name],</p>
+
+              <h1 class="hero-headline" style="font-size:28px;font-weight:700;color:#ffffff;margin:0 0 18px;line-height:1.3;letter-spacing:-0.5px;">
+                Quick heads up — we're <em style="font-style:normal;color:#d4c57c;">leveling up</em>.
+              </h1>
+
+              <p class="body-text" style="font-size:15px;color:#b8b5ad;line-height:1.7;margin:0 0 16px;">
+                First off — thank you for being part of the Ignite Peptides team. You've been incredible to work with, and the results you've driven speak for themselves. Nothing about that changes.
+              </p>
+
+              <p class="body-text" style="font-size:15px;color:#b8b5ad;line-height:1.7;margin:0 0 16px;">
+                What <em>is</em> changing: <strong style="color:#e0ddd5;font-weight:600;">we've built something bigger.</strong> HermanRX is our full-scale prescription telehealth platform — same team, same quality, but with a massively expanded therapy catalogue and a partner program designed to put <strong style="color:#e0ddd5;font-weight:600;">significantly more money in your pocket</strong>. We're also adding <strong style="color:#e0ddd5;font-weight:600;">build-your-own diagnostic labs</strong>, even more therapies, and hopefully more peptides soon — this thing is growing fast.
+              </p>
+
+              <p class="body-text" style="font-size:15px;color:#b8b5ad;line-height:1.7;margin:0 0 16px;">
+                We're not shutting doors — we're opening bigger ones. And because you've already proven yourself, I wanted to bring this to <em>you</em> first before we open it up wider.
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- ===== DIVIDER ===== -->
+          <tr><td style="padding:0 32px;"><hr style="border:none;border-top:1px solid rgba(255,255,255,0.06);margin:0;"></td></tr>
+
+          <!-- ===== THE NUMBERS ===== -->
+          <tr>
+            <td style="padding:36px 32px 20px;">
+              <p class="section-label" style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:#d4c57c;margin:0 0 10px;">The Money</p>
+              <h2 class="section-title" style="font-size:22px;font-weight:700;color:#ffffff;margin:0 0 8px;line-height:1.3;">Here's what you'd be earning</h2>
+              <p class="section-subtitle" style="font-size:14px;color:#8a877f;margin:0 0 24px;line-height:1.5;">
+                Flat CPA payouts per patient acquisition. No caps, no games — just money every time someone converts through your link.
+              </p>
+            </td>
+          </tr>
+
+          <!-- CPA Table -->
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table class="cpa-table" role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;border-collapse:separate;border-spacing:0;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.06);">
+                <thead>
+                  <tr>
+                    <th style="background-color:rgba(212,197,124,0.08);padding:12px 16px;text-align:left;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#d4c57c;border-bottom:1px solid rgba(255,255,255,0.06);">Therapy</th>
+                    <th style="background-color:rgba(212,197,124,0.08);padding:12px 16px;text-align:right;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#d4c57c;border-bottom:1px solid rgba(255,255,255,0.06);">Your CPA</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <!-- Weight Loss -->
+                  <tr>
+                    <td colspan="2" style="background-color:rgba(255,255,255,0.02);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#8a877f;padding:10px 16px;border-bottom:1px solid rgba(255,255,255,0.04);">🔥 Weight Loss (GLP-1)</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px;font-size:14px;color:#e0ddd5;font-weight:500;border-bottom:1px solid rgba(255,255,255,0.04);">Semaglutide + B12</td>
+                    <td style="padding:14px 16px;text-align:right;font-weight:700;color:#d4c57c;font-size:18px;border-bottom:1px solid rgba(255,255,255,0.04);">$120</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px;font-size:14px;color:#e0ddd5;font-weight:500;border-bottom:1px solid rgba(255,255,255,0.04);">Tirzepatide + B12</td>
+                    <td style="padding:14px 16px;text-align:right;font-weight:700;color:#d4c57c;font-size:18px;border-bottom:1px solid rgba(255,255,255,0.04);">$120</td>
+                  </tr>
+                  <!-- Peptides & Longevity -->
+                  <tr>
+                    <td colspan="2" style="background-color:rgba(255,255,255,0.02);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#8a877f;padding:10px 16px;border-bottom:1px solid rgba(255,255,255,0.04);">💉 Peptides & Longevity</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px;font-size:14px;color:#e0ddd5;font-weight:500;border-bottom:1px solid rgba(255,255,255,0.04);">Sermorelin</td>
+                    <td style="padding:14px 16px;text-align:right;font-weight:700;color:#4ecdc4;font-size:16px;border-bottom:1px solid rgba(255,255,255,0.04);">$50</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px;font-size:14px;color:#e0ddd5;font-weight:500;border-bottom:1px solid rgba(255,255,255,0.04);">NAD+</td>
+                    <td style="padding:14px 16px;text-align:right;font-weight:700;color:#4ecdc4;font-size:16px;border-bottom:1px solid rgba(255,255,255,0.04);">$50</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px;font-size:14px;color:#e0ddd5;font-weight:500;border-bottom:1px solid rgba(255,255,255,0.04);">B12 / Glutathione</td>
+                    <td style="padding:14px 16px;text-align:right;font-weight:700;color:#4ecdc4;font-size:16px;border-bottom:1px solid rgba(255,255,255,0.04);">$50</td>
+                  </tr>
+                  <!-- Hormones -->
+                  <tr>
+                    <td colspan="2" style="background-color:rgba(255,255,255,0.02);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#8a877f;padding:10px 16px;border-bottom:1px solid rgba(255,255,255,0.04);">⚡ Hormones</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px;font-size:14px;color:#e0ddd5;font-weight:500;border-bottom:1px solid rgba(255,255,255,0.04);">Testosterone (TRT)</td>
+                    <td style="padding:14px 16px;text-align:right;font-weight:700;color:#4ecdc4;font-size:16px;border-bottom:1px solid rgba(255,255,255,0.04);">$50</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px;font-size:14px;color:#e0ddd5;font-weight:500;border-bottom:1px solid rgba(255,255,255,0.04);">Thyroid Optimization</td>
+                    <td style="padding:14px 16px;text-align:right;font-weight:700;color:#4ecdc4;font-size:16px;border-bottom:1px solid rgba(255,255,255,0.04);">$50</td>
+                  </tr>
+                  <!-- Sexual Health -->
+                  <tr>
+                    <td colspan="2" style="background-color:rgba(255,255,255,0.02);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#8a877f;padding:10px 16px;border-bottom:1px solid rgba(255,255,255,0.04);">💊 Sexual Health</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px;font-size:14px;color:#e0ddd5;font-weight:500;border-bottom:1px solid rgba(255,255,255,0.04);">Tadalafil / Sildenafil</td>
+                    <td style="padding:14px 16px;text-align:right;font-weight:700;color:#4ecdc4;font-size:16px;border-bottom:1px solid rgba(255,255,255,0.04);">$25</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px;font-size:14px;color:#e0ddd5;font-weight:500;border-bottom:1px solid rgba(255,255,255,0.04);">PT-141</td>
+                    <td style="padding:14px 16px;text-align:right;font-weight:700;color:#4ecdc4;font-size:16px;border-bottom:1px solid rgba(255,255,255,0.04);">$25</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px;font-size:14px;color:#8a877f;font-style:italic;">…and many more coming soon</td>
+                    <td style="padding:14px 16px;text-align:right;"><a href="https://hermanrx.com" target="_blank" style="color:#d4c57c;text-decoration:underline;font-size:13px;font-weight:600;">See all therapies →</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Quick math callout -->
+          <tr>
+            <td style="padding:10px 32px 36px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:rgba(212,197,124,0.06);border:1px solid rgba(212,197,124,0.12);border-radius:10px;">
+                <tr>
+                  <td style="padding:18px 20px;text-align:center;">
+                    <p style="margin:0;font-size:13px;color:#8a877f;">Quick math: <strong style="color:#d4c57c;">30 GLP-1 referrals/mo = $3,600</strong> · Mix in peptides + TRT? You're easily at <strong style="color:#d4c57c;">$5K+/mo</strong></p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ===== DIVIDER ===== -->
+          <tr><td style="padding:0 32px;"><hr style="border:none;border-top:1px solid rgba(255,255,255,0.06);margin:0;"></td></tr>
+
+          <!-- ===== DEALS WE CAN STRUCTURE ===== -->
+          <tr>
+            <td style="padding:36px 32px 20px;">
+              <p class="section-label" style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:#d4c57c;margin:0 0 10px;">Let's Talk Deals</p>
+              <h2 class="section-title" style="font-size:22px;font-weight:700;color:#ffffff;margin:0 0 8px;line-height:1.3;">What we can put together for you</h2>
+              <p class="section-subtitle" style="font-size:14px;color:#8a877f;margin:0 0 24px;line-height:1.5;">
+                You've already got a track record with us. That means we can structure something beyond the standard program:
+              </p>
+            </td>
+          </tr>
+
+          <!-- Deal Card 1 -->
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:linear-gradient(135deg, rgba(212,197,124,0.08) 0%, rgba(78,205,196,0.06) 100%);border:1px solid rgba(212,197,124,0.15);border-radius:14px;">
+                <tr>
+                  <td style="padding:24px;">
+                    <p style="font-size:16px;font-weight:700;color:#ffffff;margin:0 0 16px;">🤝 Accelerated CPA Bumps</p>
+                    <p style="font-size:14px;color:#b8b5ad;line-height:1.7;margin:0 0 12px;">
+                      Hit volume milestones and your per-patient CPA goes up — not down. We reward proven partners with <strong style="color:#e0ddd5;">tiered CPA increases</strong> based on monthly volume. The more you send, the more each one is worth.
+                    </p>
+                    <p style="font-size:13px;color:#d4c57c;margin:0;font-weight:600;">→ Already doing 50+/mo? Let's talk custom rates.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Deal Card 2 -->
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:linear-gradient(135deg, rgba(212,197,124,0.08) 0%, rgba(78,205,196,0.06) 100%);border:1px solid rgba(212,197,124,0.15);border-radius:14px;">
+                <tr>
+                  <td style="padding:24px;">
+                    <p style="font-size:16px;font-weight:700;color:#ffffff;margin:0 0 16px;">🎯 Custom Promo Code + Landing Page</p>
+                    <p style="font-size:14px;color:#b8b5ad;line-height:1.7;margin:0 0 12px;">
+                      Your audience gets a <strong style="color:#e0ddd5;">personal 10% discount</strong> through your branded promo code. We can also spin up a <strong style="color:#e0ddd5;">co-branded landing page</strong> just for your traffic — better UX, better conversions, more money.
+                    </p>
+                    <p style="font-size:13px;color:#d4c57c;margin:0;font-weight:600;">→ Higher conversion = higher earnings. Simple.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Deal Card 3 -->
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:linear-gradient(135deg, rgba(212,197,124,0.08) 0%, rgba(78,205,196,0.06) 100%);border:1px solid rgba(212,197,124,0.15);border-radius:14px;">
+                <tr>
+                  <td style="padding:24px;">
+                    <p style="font-size:16px;font-weight:700;color:#ffffff;margin:0 0 16px;">📦 Multi-Therapy Bundles</p>
+                    <p style="font-size:14px;color:#b8b5ad;line-height:1.7;margin:0 0 12px;">
+                      Instead of pushing one product, you now have <strong style="color:#e0ddd5;">15+ therapies across 5 categories</strong>. A single follower can convert on weight loss <em>and</em> peptides <em>and</em> TRT — stacking CPAs from the same audience. The average partner earns across <strong style="color:#e0ddd5;">2-3 categories</strong>.
+                    </p>
+                    <p style="font-size:13px;color:#d4c57c;margin:0;font-weight:600;">→ One audience, multiple revenue streams.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Deal Card 4 -->
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:linear-gradient(135deg, rgba(212,197,124,0.08) 0%, rgba(78,205,196,0.06) 100%);border:1px solid rgba(212,197,124,0.15);border-radius:14px;">
+                <tr>
+                  <td style="padding:24px;">
+                    <p style="font-size:16px;font-weight:700;color:#ffffff;margin:0 0 16px;">💰 Early Mover Bonus</p>
+                    <p style="font-size:14px;color:#b8b5ad;line-height:1.7;margin:0 0 12px;">
+                      Since you're getting in early, we're open to structuring a <strong style="color:#e0ddd5;">signing bonus</strong> or <strong style="color:#e0ddd5;">guaranteed minimum</strong> for your first 90 days — something to eliminate the transition risk entirely. We want to make this a no-brainer for you. Real talk: <strong style="color:#e0ddd5;">these CPA rates will be dropping soon</strong> as we scale, so locking in now gets you the best possible numbers. Let's get you onboarded and get you making some sales while the rates are at their peak.
+                    </p>
+                    <p style="font-size:13px;color:#d4c57c;margin:0;font-weight:600;">→ Lock in today's rates before they drop. First movers win.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Deal Card 5 -->
+          <tr>
+            <td style="padding:0 32px 36px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:linear-gradient(135deg, rgba(212,197,124,0.08) 0%, rgba(78,205,196,0.06) 100%);border:1px solid rgba(212,197,124,0.15);border-radius:14px;">
+                <tr>
+                  <td style="padding:24px;">
+                    <p style="font-size:16px;font-weight:700;color:#ffffff;margin:0 0 16px;">🖼️ Full Media Kit — Ready to Go</p>
+                    <p style="font-size:14px;color:#b8b5ad;line-height:1.7;margin:0 0 12px;">
+                      We've built out a <strong style="color:#e0ddd5;">complete media kit</strong> with product images, logos, banners, packaging photos, and social assets — all professionally shot and ready to drop into any <strong style="color:#e0ddd5;">website, email, or newsletter</strong>. No need to create your own graphics. Just grab, post, and earn.
+                    </p>
+                    <p style="font-size:13px;color:#d4c57c;margin:0;font-weight:600;">→ Everything you need to start promoting, day one.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ===== DIVIDER ===== -->
+          <tr><td style="padding:0 32px;"><hr style="border:none;border-top:1px solid rgba(255,255,255,0.06);margin:0;"></td></tr>
+
+          <!-- ===== WHY IT'S A BETTER FIT ===== -->
+          <tr>
+            <td style="padding:36px 32px 20px;">
+              <p class="section-label" style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:#d4c57c;margin:0 0 10px;">Why It Works</p>
+              <h2 class="section-title" style="font-size:22px;font-weight:700;color:#ffffff;margin:0 0 8px;line-height:1.3;">Why your audience will love this</h2>
+              <p class="section-subtitle" style="font-size:14px;color:#8a877f;margin:0 0 24px;line-height:1.5;">
+                Better conversions for you start with a better product for them.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Benefits -->
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;">
+                <tr>
+                  <td style="padding:16px 18px;">
+                    <p style="font-size:13px;font-weight:600;color:#e0ddd5;margin:0 0 4px;">No Membership Fee <span style="display:inline-block;background:rgba(78,205,196,0.12);color:#4ecdc4;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;margin-left:8px;">$0</span></p>
+                    <p style="font-size:12px;color:#8a877f;margin:0;">Competitors charge $79–$149/mo. HermanRX: zero.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;">
+                <tr>
+                  <td style="padding:16px 18px;">
+                    <p style="font-size:13px;font-weight:600;color:#e0ddd5;margin:0 0 4px;">Doctor Visit Included <span style="display:inline-block;background:rgba(78,205,196,0.12);color:#4ecdc4;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;margin-left:8px;">Included</span></p>
+                    <p style="font-size:12px;color:#8a877f;margin:0;">Licensed provider consultation included with every Rx. Others charge $50–$150 per visit.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;">
+                <tr>
+                  <td style="padding:16px 18px;">
+                    <p style="font-size:13px;font-weight:600;color:#e0ddd5;margin:0 0 4px;">Free Discreet Shipping <span style="display:inline-block;background:rgba(78,205,196,0.12);color:#4ecdc4;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;margin-left:8px;">Free</span></p>
+                    <p style="font-size:12px;color:#8a877f;margin:0;">Unmarked packaging, shipped fast, always free. Fewer objections = better conversions.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;">
+                <tr>
+                  <td style="padding:16px 18px;">
+                    <p style="font-size:13px;font-weight:600;color:#e0ddd5;margin:0 0 4px;">US Compounding Pharmacies <span style="display:inline-block;background:rgba(78,205,196,0.12);color:#4ecdc4;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;margin-left:8px;">Legit</span></p>
+                    <p style="font-size:12px;color:#8a877f;margin:0;">FDA-regulated, licensed providers, HIPAA compliant. Your audience trusts what you recommend — this delivers.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;">
+                <tr>
+                  <td style="padding:16px 18px;">
+                    <p style="font-size:13px;font-weight:600;color:#e0ddd5;margin:0 0 4px;">Cancel Anytime <span style="display:inline-block;background:rgba(78,205,196,0.12);color:#4ecdc4;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;margin-left:8px;">No Lock-In</span></p>
+                    <p style="font-size:12px;color:#8a877f;margin:0;">No contracts, no cancellation fees. Easy sell, zero risk for your followers.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 32px 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;">
+                <tr>
+                  <td style="padding:16px 18px;">
+                    <p style="font-size:13px;font-weight:600;color:#e0ddd5;margin:0 0 4px;">24/7 Board Certified Doctor Oversight <span style="display:inline-block;background:rgba(78,205,196,0.12);color:#4ecdc4;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;margin-left:8px;">24/7</span></p>
+                    <p style="font-size:12px;color:#8a877f;margin:0;">Our platform hosts 24/7 live chat and phone access to board certified doctors — day or night. Patients always have direct doctor support.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 32px 36px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;">
+                <tr>
+                  <td style="padding:16px 18px;">
+                    <p style="font-size:13px;font-weight:600;color:#e0ddd5;margin:0 0 4px;">Everything Included in the Box <span style="display:inline-block;background:rgba(78,205,196,0.12);color:#4ecdc4;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;margin-left:8px;">Ready to Use</span></p>
+                    <p style="font-size:12px;color:#8a877f;margin:0;">Every treatment ships with everything the patient needs — needles (if applicable), alcohol wipes, and clear instructions on how to use the product. Zero confusion, zero trips to the pharmacy.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ===== DIVIDER ===== -->
+          <tr><td style="padding:0 32px;"><hr style="border:none;border-top:1px solid rgba(255,255,255,0.06);margin:0;"></td></tr>
+
+          <!-- ===== HOW TO GET STARTED ===== -->
+          <tr>
+            <td style="padding:36px 32px 10px;">
+              <p class="section-label" style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:#d4c57c;margin:0 0 10px;">Next Steps</p>
+              <h2 class="section-title" style="font-size:22px;font-weight:700;color:#ffffff;margin:0 0 8px;line-height:1.3;">Getting started takes 10 minutes</h2>
+            </td>
+          </tr>
+
+          <!-- Steps -->
+          <tr>
+            <td style="padding:10px 32px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td width="36" valign="top" style="padding-right:14px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0">
+                      <tr>
+                        <td style="width:32px;height:32px;background:rgba(212,197,124,0.12);border-radius:50%;text-align:center;line-height:32px;font-size:14px;font-weight:700;color:#d4c57c;">1</td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td style="padding-bottom:20px;">
+                    <p style="margin:0 0 2px;font-size:14px;font-weight:600;color:#e0ddd5;">Apply through our IMPACT portal</p>
+                    <p style="margin:0;font-size:13px;color:#8a877f;line-height:1.5;">Same enterprise platform used by Uber, Shopify, and Adidas. Takes under 5 min.</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td width="36" valign="top" style="padding-right:14px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0">
+                      <tr>
+                        <td style="width:32px;height:32px;background:rgba(212,197,124,0.12);border-radius:50%;text-align:center;line-height:32px;font-size:14px;font-weight:700;color:#d4c57c;">2</td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td style="padding-bottom:20px;">
+                    <p style="margin:0 0 2px;font-size:14px;font-weight:600;color:#e0ddd5;">Get your custom links + promo code</p>
+                    <p style="margin:0;font-size:13px;color:#8a877f;line-height:1.5;">Approved within 24 hours since you're already in good standing.</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td width="36" valign="top" style="padding-right:14px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0">
+                      <tr>
+                        <td style="width:32px;height:32px;background:rgba(212,197,124,0.12);border-radius:50%;text-align:center;line-height:32px;font-size:14px;font-weight:700;color:#d4c57c;">3</td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td style="padding-bottom:20px;">
+                    <p style="margin:0 0 2px;font-size:14px;font-weight:600;color:#e0ddd5;">Start sharing — earn on every conversion</p>
+                    <p style="margin:0;font-size:13px;color:#8a877f;line-height:1.5;">Real-time tracking, payouts via direct deposit. No caps.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ===== CTA ===== -->
+          <tr>
+            <td style="text-align:center;padding:20px 32px 10px;">
+              <a href="https://app.impact.com/campaign-promo-signup/HermanRx.brand?execution=e10s1&io=CFAppZgYWpQa4P2WAauzEuj7kWfTIuP7a3cmLJKhH%2BFquG895p7FNo6ZWNsuSDhl#/?viewkey=signUpContractPreview" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(135deg, #d4c57c 0%, #bfa94e 100%);color:#0a0a0c !important;font-size:15px;font-weight:700;text-decoration:none;padding:16px 44px;border-radius:50px;letter-spacing:0.3px;">Apply on IMPACT →</a>
+            </td>
+          </tr>
+          <tr>
+            <td style="text-align:center;padding:0 32px 36px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:10px;margin-top:14px;">
+                <tr>
+                  <td style="padding:16px 20px;text-align:center;">
+                    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#e0ddd5;">Questions? Need help onboarding?</p>
+                    <p style="margin:0;font-size:13px;color:#8a877f;">Just <strong style="color:#d4c57c;">reply to this email</strong> and I'll personally get you set up.</p>
+                  </td>
+                </tr>
+              </table>
+              <p style="font-size:13px;color:#8a877f;margin:14px 0 0;"><a href="https://partners.hermanrx.com" target="_blank" style="color:#d4c57c;text-decoration:underline;font-weight:600;">Learn More →</a></p>
+            </td>
+          </tr>
+
+          <!-- ===== DIVIDER ===== -->
+          <tr><td style="padding:0 32px;"><hr style="border:none;border-top:1px solid rgba(255,255,255,0.06);margin:0;"></td></tr>
+
+          <!-- ===== CLOSING ===== -->
+          <tr>
+            <td style="padding:32px;">
+              <p style="font-size:15px;color:#b8b5ad;line-height:1.7;margin:0 0 16px;">
+                Look — I know switching anything feels like friction. But this isn't really a switch. It's the same team you've been working with, just with a way bigger catalogue and a program structured to pay you more. Everything you were doing with Ignite translates directly.
+              </p>
+              <p style="font-size:15px;color:#b8b5ad;line-height:1.7;margin:0 0 24px;">
+                If you want to hop on a quick call to talk numbers or structure something custom, I'm wide open. <strong style="color:#e0ddd5;">Just hit reply</strong> — I'll personally handle everything on our end to get you onboarded and earning.
+              </p>
+              <p style="font-size:15px;color:#b8b5ad;line-height:1.7;margin:0 0 6px;">Talk soon,</p>
+              <p style="font-size:15px;font-weight:600;color:#e0ddd5;margin:0 0 4px;">Zach</p>
+              <p style="font-size:13px;color:#8a877f;margin:0;">Founder · <a href="https://hermanrx.com" target="_blank" style="color:#d4c57c;text-decoration:none;">Ignite Peptides</a> & <a href="https://hermanrx.com" target="_blank" style="color:#d4c57c;text-decoration:none;">HermanRX</a></p>
+            </td>
+          </tr>
+
+          <!-- ===== FOOTER ===== -->
+          <tr>
+            <td style="padding:24px 32px 40px;text-align:center;font-size:12px;color:#5a5750;line-height:1.6;">
+              <p style="margin:0 0 12px;font-size:18px;font-weight:800;letter-spacing:1px;color:#d4c57c;opacity:0.3;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">HERMAN<span style="color:#ffffff;">RX</span></p>
+              HermanRX · Prescription Telehealth, Delivered<br>
+              <a href="https://hermanrx.com" target="_blank" style="color:#8a877f;text-decoration:underline;">hermanrx.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:partners@hermanrx.com" style="color:#8a877f;text-decoration:underline;">partners@hermanrx.com</a><br><br>
+              <span style="font-size:11px;color:#3d3b37;">You're receiving this because you're an existing Ignite Peptides partner.<br>
+              If you'd prefer not to hear about this, just reply and let us know.</span>
+            </td>
+          </tr>
+
+        </table>
+        <!--[if mso]></td></tr></table><![endif]-->
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
